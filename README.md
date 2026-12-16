@@ -16,6 +16,7 @@
 
 The project explores the creative possibilities of web development by transforming pure code into an engaging visual presentation dedicated to Victory Day.
 
+ LinkedIn Post: https://lnkd.in/p/gijE7SuJ
 ---
 
 ## ✨ Features
