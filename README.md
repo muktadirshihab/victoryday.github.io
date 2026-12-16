@@ -62,6 +62,8 @@ The goal of this project is to combine programming and creativity to build a mea
 Victory Day represents the courage, sacrifices, and determination that shaped our freedom. May this digital creation serve as a tribute to the spirit of victory and the pride of our nation.
 
 🇧🇩 HONOR THE PAST • CELEBRATE THE VICTORY • INSPIRE THE FUTURE 🇧🇩
-Made with ❤️ using HTML5
+
+```Made with ❤️ using HTML5 ```
+
 © 2026 Victory Day Project
-```
+
