@@ -51,7 +51,6 @@ What makes this project unique?
 Victory-Day/
 │
 └── index.html
-</div>
 ```
 🎯 Project Vision
 
