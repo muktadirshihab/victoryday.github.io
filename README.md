@@ -51,3 +51,17 @@ What makes this project unique?
 Victory-Day/
 │
 └── index.html
+
+🎯 Project Vision
+
+The goal of this project is to combine programming and creativity to build a meaningful digital tribute to Victory Day—showcasing how fundamental web technologies can create rich visual storytelling without external media dependencies.
+
+❤️ A Tribute to Victory
+
+Victory Day represents the courage, sacrifices, and determination that shaped our freedom. May this digital creation serve as a tribute to the spirit of victory and the pride of our nation.
+
+🇧🇩 HONOR THE PAST • CELEBRATE THE VICTORY • INSPIRE THE FUTURE 🇧🇩
+Made with ❤️ using HTML5
+© 2026 Victory Day Project
+</div>
+```
